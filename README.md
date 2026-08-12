@@ -1,4 +1,4 @@
-# Olá, eu sou Vinicius 👋
+Vinicius Regazio
 
 🎓 Cursando Análise e Desenvolvimento de Sistemas na Fatec  
 🎮 Técnico em Programação de Jogos Digitais pela Etec Jornalista Roberto Marinho  
