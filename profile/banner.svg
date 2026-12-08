@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Olá, eu sou o Vinícius Regazio. Desenvolvedor C# / .NET, Python e Web, em busca de estágio.">
+  <style>
+    .w{animation-timing-function:linear}
+    @keyframes wave{from{transform:translateX(0)}to{transform:translateX(-1000px)}}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes hand{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    @keyframes glow{0%,100%{opacity:.35}50%{opacity:.6}}
+    .hello{font:500 20px -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#c9d1d9;animation:rise .8s ease-out both}
+    .hand{font-size:22px;transform-box:fill-box;transform-origin:70% 80%;animation:hand 2.4s ease-in-out 1s infinite}
+    .name{font:700 54px -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#ffffff;animation:rise .9s ease-out .15s both}
+    .type{font:500 24px 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', 'Courier New', monospace;fill:#79c0ff}
+    .cursor{fill:#79c0ff;animation:blink .9s step-end infinite}
+    .orb{animation:glow 6s ease-in-out infinite}
+    @keyframes t0{0%{transform:translateX(0);opacity:1}12.500%{transform:translateX(331.2px);opacity:1}25.000%{transform:translateX(331.2px);opacity:1}30.000%{transform:translateX(0);opacity:1}33.300%{transform:translateX(0);opacity:1}33.333%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:0}}
+    @keyframes t1{0%{transform:translateX(0);opacity:1}12.500%{transform:translateX(345.6px);opacity:1}25.000%{transform:translateX(345.6px);opacity:1}30.000%{transform:translateX(0);opacity:1}33.300%{transform:translateX(0);opacity:1}33.333%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:0}}
+    @keyframes t2{0%{transform:translateX(0);opacity:1}12.500%{transform:translateX(547.2px);opacity:1}25.000%{transform:translateX(547.2px);opacity:1}30.000%{transform:translateX(0);opacity:1}33.300%{transform:translateX(0);opacity:1}33.333%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:0}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset=".55" stop-color="#161b3d"/>
+      <stop offset="1" stop-color="#3b1f8f"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a371f7" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="240" rx="16"/></clipPath>
+    <clipPath id="c0"><rect x="3.2" y="142" width="331.2" height="42" style="animation:t0 12.0s steps(23,end) -0.0s infinite"/></clipPath>
+    <clipPath id="c1"><rect x="-18.4" y="142" width="345.6" height="42" style="animation:t1 12.0s steps(24,end) -8.0s infinite"/></clipPath>
+    <clipPath id="c2"><rect x="-320.8" y="142" width="547.2" height="42" style="animation:t2 12.0s steps(38,end) -4.0s infinite"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1000" height="240" fill="url(#bg)"/>
+  <circle class="orb" cx="860" cy="40" r="180" fill="url(#orb)"/>
+  <circle class="orb" style="animation-delay:-3s" cx="120" cy="200" r="140" fill="url(#orb)"/>
+  <path class="w" style="animation:wave 14s linear infinite" fill="#58a6ff" fill-opacity="0.18" d="M0,212 C125,202 375,222 500,212 C625,202 875,222 1000,212 C1125,202 1375,222 1500,212 C1625,202 1875,222 2000,212 L2000,240 L0,240 Z"/>
+  <path class="w" style="animation:wave 10s linear infinite reverse" fill="#a371f7" fill-opacity="0.25" d="M0,220 C100,212 300,228 400,220 C500,212 700,228 800,220 C900,212 1100,228 1200,220 C1300,212 1500,228 1600,220 C1700,212 1900,228 2000,220 L2000,240 L0,240 Z"/>
+  <path class="w" style="animation:wave 7s linear infinite" fill="#ffffff" fill-opacity="0.1" d="M0,228 C125,222 375,234 500,228 C625,222 875,234 1000,228 C1125,222 1375,234 1500,228 C1625,222 1875,234 2000,228 L2000,240 L0,240 Z"/>
+  <text class="hello" x="486.0" y="62" text-anchor="middle">Olá, eu sou o</text>
+  <text class="hand" x="556.0" y="63">👋</text>
+  <text class="name" x="500.0" y="122" text-anchor="middle">Vinícius Regazio</text>
+  <text x="334.4" y="172" clip-path="url(#c0)" class="type" textLength="331.2" lengthAdjust="spacingAndGlyphs">Desenvolvedor C# / .NET</text>
+  <g style="animation:t0 12.0s steps(23,end) -0.0s infinite"><rect class="cursor" x="336.4" y="150" width="3" height="28" rx="1"/></g>
+  <text x="327.2" y="172" clip-path="url(#c1)" class="type" textLength="345.6" lengthAdjust="spacingAndGlyphs">Python · Automação · Web</text>
+  <g style="animation:t1 12.0s steps(24,end) -8.0s infinite"><rect class="cursor" x="329.2" y="150" width="3" height="28" rx="1"/></g>
+  <text x="226.4" y="172" clip-path="url(#c2)" class="type" textLength="547.2" lengthAdjust="spacingAndGlyphs">Em busca de estágio em desenvolvimento</text>
+  <g style="animation:t2 12.0s steps(38,end) -4.0s infinite"><rect class="cursor" x="228.4" y="150" width="3" height="28" rx="1"/></g>
+  </g>
+</svg>
