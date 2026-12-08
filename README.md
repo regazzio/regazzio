@@ -22,7 +22,7 @@
 - 🌱 Aprofundando em **C# / .NET** e **Python**
 - ⚙️ Crio **automações** com Python e C#: planilhas Excel, sistemas web, WhatsApp e e-mail
 - 🧩 Gosto de lógica e de construir projetos práticos, que resolvem problemas reais
-- 🔎 Procurando **estágio** em desenvolvimento — fique à vontade para me chamar!
+
 
 ## 📌 Projetos em destaque
 
